@@ -1,5 +1,5 @@
 # Hi, my name is Alexssander
-### I am 30 years old and I am an Android Developer, Computer Science Student and I'm searching for a job to improve my skills.
+### I am 30 years old, Java and Kotlin Back-end developer and a Computer Science Student.
 
 [![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alexssander-tavares-b4b03928a/)
 
